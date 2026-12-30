@@ -1,0 +1,694 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PIB Press Releases — Last 48 Hours</title>
+    <meta
+      name="description"
+      content="Automated digest of official Press Information Bureau (PIB) English press releases from the last 48 hours."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-paper: #fafaf7;
+        --bg-surface: #ffffff;
+        --ink-primary: #141413;
+        --ink-secondary: #4a4843;
+        --ink-muted: #6e6b64;
+        --rule-strong: #141413;
+        --rule-subtle: #e2dfd7;
+        --accent: #8b261d;
+        --accent-soft: #f5ebe9;
+        --badge-bg: #f1efe9;
+        --badge-text: #3d3b36;
+        --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+        --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: var(--bg-paper);
+        color: var(--ink-primary);
+        font-family: var(--font-sans);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .page {
+        max-width: 920px;
+        margin: 0 auto;
+        padding: 28px 20px 64px;
+      }
+
+      /* Newspaper Masthead */
+      .masthead {
+        text-align: center;
+        padding-bottom: 18px;
+        border-bottom: 2px solid var(--rule-strong);
+        position: relative;
+      }
+
+      .masthead::after {
+        content: '';
+        display: block;
+        height: 1px;
+        background: var(--rule-strong);
+        margin-top: 3px;
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: -6px;
+      }
+
+      .kicker {
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--ink-muted);
+        margin-bottom: 8px;
+      }
+
+      .masthead h1 {
+        font-family: var(--font-serif);
+        font-size: clamp(2rem, 5vw, 3.1rem);
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        line-height: 1.08;
+        margin: 0;
+        color: var(--ink-primary);
+      }
+
+      .tagline {
+        font-size: 0.92rem;
+        color: var(--ink-secondary);
+        margin: 10px 0 0;
+      }
+
+      /* Meta bar under masthead */
+      .meta-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px 16px;
+        padding: 16px 0 12px;
+        border-bottom: 1px solid var(--rule-subtle);
+        font-size: 0.82rem;
+        color: var(--ink-muted);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .meta-bar strong {
+        color: var(--ink-primary);
+        font-weight: 600;
+      }
+
+      .meta-right {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .dot {
+        color: #bdb8ad;
+      }
+
+      /* Search & Ministry Filter Controls */
+      .controls {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 12px;
+        padding: 20px 0 14px;
+        border-bottom: 1px solid var(--rule-subtle);
+      }
+
+      @media (max-width: 640px) {
+        .controls {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .search-wrap {
+        position: relative;
+        display: flex;
+        align-items: center;
+      }
+
+      .search-icon {
+        position: absolute;
+        left: 14px;
+        width: 17px;
+        height: 17px;
+        color: var(--ink-muted);
+        pointer-events: none;
+      }
+
+      .search-input {
+        width: 100%;
+        height: 44px;
+        padding: 0 40px 0 42px;
+        font-family: var(--font-sans);
+        font-size: 0.95rem;
+        color: var(--ink-primary);
+        background: var(--bg-surface);
+        border: 1px solid #d4d0c7;
+        border-radius: 4px;
+        transition: border-color 150ms ease, box-shadow 150ms ease;
+      }
+
+      .search-input::placeholder {
+        color: #8c887f;
+      }
+
+      .search-input:focus {
+        outline: none;
+        border-color: var(--accent);
+        box-shadow: 0 0 0 3px var(--accent-soft);
+      }
+
+      .clear-btn {
+        position: absolute;
+        right: 10px;
+        background: transparent;
+        border: none;
+        color: var(--ink-muted);
+        font-size: 0.8rem;
+        font-weight: 500;
+        padding: 4px 8px;
+        cursor: pointer;
+        border-radius: 3px;
+        display: none;
+      }
+
+      .clear-btn.visible {
+        display: inline-block;
+      }
+
+      .clear-btn:hover {
+        color: var(--ink-primary);
+        background: var(--badge-bg);
+      }
+
+      .ministry-select {
+        height: 44px;
+        padding: 0 34px 0 12px;
+        font-family: var(--font-sans);
+        font-size: 0.88rem;
+        color: var(--ink-primary);
+        background: var(--bg-surface);
+        border: 1px solid #d4d0c7;
+        border-radius: 4px;
+        cursor: pointer;
+        max-width: 280px;
+      }
+
+      @media (max-width: 640px) {
+        .ministry-select {
+          max-width: 100%;
+          width: 100%;
+        }
+      }
+
+      .ministry-select:focus {
+        outline: none;
+        border-color: var(--accent);
+        box-shadow: 0 0 0 3px var(--accent-soft);
+      }
+
+      .results-summary {
+        padding: 12px 0 4px;
+        font-size: 0.82rem;
+        color: var(--ink-muted);
+        font-variant-numeric: tabular-nums;
+      }
+
+      /* Release List */
+      .releases {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .release-card {
+        padding: 22px 0;
+        border-bottom: 1px solid var(--rule-subtle);
+        transition: background-color 150ms ease;
+      }
+
+      .release-meta {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px 12px;
+        margin-bottom: 8px;
+      }
+
+      .ministry-badge {
+        display: inline-block;
+        padding: 3px 9px;
+        font-size: 0.72rem;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        color: var(--badge-text);
+        background: var(--badge-bg);
+        border: 1px solid #dfdcd4;
+        border-radius: 2px;
+      }
+
+      .release-time {
+        font-size: 0.8rem;
+        color: var(--ink-muted);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .release-title {
+        margin: 0 0 8px;
+        font-family: var(--font-serif);
+        font-size: clamp(1.22rem, 2.4vw, 1.48rem);
+        font-weight: 600;
+        line-height: 1.28;
+        letter-spacing: -0.01em;
+        text-wrap: balance;
+      }
+
+      .release-title a {
+        color: var(--ink-primary);
+        text-decoration: none;
+        transition: color 150ms ease;
+      }
+
+      .release-title a:hover {
+        color: var(--accent);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        text-decoration-thickness: 1px;
+      }
+
+      .release-title a:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+        border-radius: 2px;
+      }
+
+      .external-arrow {
+        display: inline-block;
+        font-family: var(--font-sans);
+        font-size: 0.8em;
+        color: var(--ink-muted);
+        margin-left: 5px;
+        vertical-align: 1px;
+        transition: transform 150ms ease, color 150ms ease;
+      }
+
+      .release-title a:hover .external-arrow {
+        color: var(--accent);
+        transform: translate(2px, -1px);
+      }
+
+      .release-summary {
+        margin: 0;
+        font-size: 0.96rem;
+        color: var(--ink-secondary);
+        max-width: 72ch;
+        line-height: 1.62;
+      }
+
+      /* Empty / Loading / Error States */
+      .state-box {
+        margin: 40px 0;
+        padding: 48px 24px;
+        text-align: center;
+        background: var(--bg-surface);
+        border: 1px solid var(--rule-subtle);
+        border-radius: 4px;
+      }
+
+      .state-box h2 {
+        font-family: var(--font-serif);
+        font-size: 1.4rem;
+        font-weight: 600;
+        margin: 0 0 8px;
+        color: var(--ink-primary);
+      }
+
+      .state-box p {
+        margin: 0 auto 18px;
+        max-width: 440px;
+        font-size: 0.93rem;
+        color: var(--ink-secondary);
+      }
+
+      .action-btn {
+        display: inline-block;
+        padding: 9px 18px;
+        font-family: var(--font-sans);
+        font-size: 0.86rem;
+        font-weight: 500;
+        color: #ffffff;
+        background: var(--ink-primary);
+        border: none;
+        border-radius: 3px;
+        cursor: pointer;
+        transition: background-color 150ms ease;
+      }
+
+      .action-btn:hover {
+        background: var(--accent);
+      }
+
+      /* Footer */
+      .footer {
+        margin-top: 40px;
+        padding-top: 18px;
+        border-top: 1px solid var(--rule-subtle);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 8px 20px;
+        font-size: 0.8rem;
+        color: var(--ink-muted);
+      }
+
+      .footer a {
+        color: var(--ink-secondary);
+        text-decoration: underline;
+        text-underline-offset: 2px;
+      }
+
+      .footer a:hover {
+        color: var(--accent);
+      }
+    </style>
+  <script src="/_aistudio-iframe.js?v=b4dec409"></script></head>
+  <body>
+    <main class="page">
+      <header class="masthead">
+        <div class="kicker">Official Government of India Releases · English Edition</div>
+        <h1>PIB Press Releases</h1>
+        <p class="tagline">A clean, automatically updated digest of the last 48 hours from the Press Information Bureau.</p>
+      </header>
+
+      <section class="meta-bar" aria-label="Feed information">
+        <div>
+          Last updated: <strong id="last-updated">Loading…</strong>
+        </div>
+        <div class="meta-right">
+          <span id="total-window">Last 48 hours</span>
+          <span class="dot" aria-hidden="true">·</span>
+          <span>Updates every 2 hours</span>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="Filter press releases">
+        <div class="search-wrap">
+          <svg
+            class="search-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input
+            id="search-input"
+            class="search-input"
+            type="search"
+            placeholder="Search by headline, ministry, or keyword…"
+            autocomplete="off"
+            aria-label="Search press releases"
+          />
+          <button id="clear-btn" class="clear-btn" type="button" aria-label="Clear search">
+            Clear
+          </button>
+        </div>
+
+        <select id="ministry-select" class="ministry-select" aria-label="Filter by ministry">
+          <option value="">All ministries</option>
+        </select>
+      </section>
+
+      <div id="results-summary" class="results-summary" aria-live="polite"></div>
+
+      <div id="content">
+        <div class="state-box">
+          <h2>Loading press releases</h2>
+          <p>Fetching the latest 48-hour digest from data.json…</p>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <div>
+          Source:
+          <a
+            href="https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1&reg=1"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Official PIB English RSS Feed
+          </a>
+        </div>
+        <div>Automatically maintained every 2 hours via GitHub Actions.</div>
+      </footer>
+    </main>
+
+    <script>
+      (function () {
+        const searchInput = document.getElementById('search-input');
+        const clearBtn = document.getElementById('clear-btn');
+        const ministrySelect = document.getElementById('ministry-select');
+        const lastUpdatedEl = document.getElementById('last-updated');
+        const totalWindowEl = document.getElementById('total-window');
+        const resultsSummaryEl = document.getElementById('results-summary');
+        const contentEl = document.getElementById('content');
+
+        let allReleases = [];
+
+        const istFormatter = new Intl.DateTimeFormat('en-IN', {
+          timeZone: 'Asia/Kolkata',
+          day: '2-digit',
+          month: 'short',
+          year: 'numeric',
+          hour: '2-digit',
+          minute: '2-digit',
+          hour12: true,
+        });
+
+        function formatIST(isoString) {
+          if (!isoString) return 'Time unavailable';
+          const date = new Date(isoString);
+          if (Number.isNaN(date.getTime())) return 'Time unavailable';
+          return istFormatter.format(date).replace(/\bam\b/i, 'AM').replace(/\bpm\b/i, 'PM') + ' IST';
+        }
+
+        function escapeHTML(value) {
+          return String(value || '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#39;');
+        }
+
+        function safeUrl(value) {
+          try {
+            const url = new URL(value);
+            if (url.protocol === 'https:' || url.protocol === 'http:') {
+              return url.href;
+            }
+          } catch (e) {
+            return '#';
+          }
+          return '#';
+        }
+
+        function populateMinistries(items) {
+          const unique = Array.from(
+            new Set(items.map((item) => (item.ministry || '').trim()).filter(Boolean))
+          ).sort((a, b) => a.localeCompare(b));
+
+          const current = ministrySelect.value;
+          ministrySelect.innerHTML = '<option value="">All ministries</option>';
+
+          unique.forEach((ministry) => {
+            const option = document.createElement('option');
+            option.value = ministry;
+            option.textContent = ministry;
+            ministrySelect.appendChild(option);
+          });
+
+          if (unique.includes(current)) {
+            ministrySelect.value = current;
+          }
+          ministrySelect.style.display = unique.length > 0 ? '' : 'none';
+        }
+
+        function renderReleases() {
+          const query = searchInput.value.trim().toLowerCase();
+          const selectedMinistry = ministrySelect.value;
+
+          clearBtn.classList.toggle('visible', query.length > 0);
+
+          const filtered = allReleases.filter((item) => {
+            if (selectedMinistry && (item.ministry || '').trim() !== selectedMinistry) {
+              return false;
+            }
+            if (!query) return true;
+            const haystack = [item.title, item.ministry, item.summary].join(' ').toLowerCase();
+            return haystack.includes(query);
+          });
+
+          if (allReleases.length === 0) {
+            resultsSummaryEl.textContent = '';
+            contentEl.innerHTML = `
+              <div class="state-box">
+                <h2>No press releases yet</h2>
+                <p>No releases were found for the last 48 hours. Run the GitHub Actions workflow once to populate data.json.</p>
+              </div>
+            `;
+            return;
+          }
+
+          if (filtered.length === 0) {
+            resultsSummaryEl.textContent = 'Showing 0 of ' + allReleases.length + ' releases';
+            contentEl.innerHTML = `
+              <div class="state-box">
+                <h2>No matching releases</h2>
+                <p>No press releases matched your current search or ministry filter. Try a broader keyword.</p>
+                <button id="reset-filters-btn" class="action-btn" type="button">Reset filters</button>
+              </div>
+            `;
+            const resetBtn = document.getElementById('reset-filters-btn');
+            if (resetBtn) {
+              resetBtn.addEventListener('click', function () {
+                searchInput.value = '';
+                ministrySelect.value = '';
+                renderReleases();
+                searchInput.focus();
+              });
+            }
+            return;
+          }
+
+          if (query || selectedMinistry) {
+            resultsSummaryEl.textContent =
+              'Showing ' +
+              filtered.length +
+              ' of ' +
+              allReleases.length +
+              (allReleases.length === 1 ? ' release' : ' releases');
+          } else {
+            resultsSummaryEl.textContent =
+              allReleases.length +
+              (allReleases.length === 1 ? ' release' : ' releases') +
+              ' published in the last 48 hours';
+          }
+
+          const listItems = filtered
+            .map((item) => {
+              const title = escapeHTML(item.title || 'Untitled release');
+              const link = escapeHTML(safeUrl(item.link));
+              const ministry = (item.ministry || '').trim();
+              const summary = (item.summary || '').trim();
+              const formattedDate = escapeHTML(formatIST(item.published_at));
+              const timeLabel =
+                item.date_source === 'fetched' ? 'Added ' + formattedDate : formattedDate;
+
+              return `
+                <li class="release-card">
+                  <div class="release-meta">
+                    ${ministry ? `<span class="ministry-badge">${escapeHTML(ministry)}</span>` : ''}
+                    <time class="release-time" datetime="${escapeHTML(item.published_at || '')}">${timeLabel}</time>
+                  </div>
+                  <h2 class="release-title">
+                    <a href="${link}" target="_blank" rel="noopener noreferrer">${title}<span class="external-arrow" aria-hidden="true">↗</span></a>
+                  </h2>
+                  ${summary ? `<p class="release-summary">${escapeHTML(summary)}</p>` : ''}
+                </li>
+              `;
+            })
+            .join('');
+
+          contentEl.innerHTML = `<ul class="releases">${listItems}</ul>`;
+        }
+
+        async function loadFeed() {
+          try {
+            const response = await fetch('./data.json?t=' + Date.now(), { cache: 'no-store' });
+            if (!response.ok) {
+              throw new Error('HTTP ' + response.status);
+            }
+            const data = await response.json();
+            const items = Array.isArray(data.items) ? data.items : Array.isArray(data) ? data : [];
+
+            // Keep only items from the last 48 hours as an extra client-side safeguard
+            const cutoff = Date.now() - 48 * 60 * 60 * 1000;
+            allReleases = items
+              .filter((item) => {
+                if (!item || !item.title || !item.link) return false;
+                if (!item.published_at) return true;
+                const ts = Date.parse(item.published_at);
+                return Number.isNaN(ts) || ts >= cutoff;
+              })
+              .sort((a, b) => {
+                const ta = Date.parse(a.published_at || '') || 0;
+                const tb = Date.parse(b.published_at || '') || 0;
+                return tb - ta;
+              });
+
+            lastUpdatedEl.textContent = data.last_updated ? formatIST(data.last_updated) : 'Not yet updated';
+            if (data.window_hours) {
+              totalWindowEl.textContent = 'Last ' + data.window_hours + ' hours';
+            }
+
+            populateMinistries(allReleases);
+            renderReleases();
+          } catch (err) {
+            lastUpdatedEl.textContent = 'Unavailable';
+            resultsSummaryEl.textContent = '';
+            contentEl.innerHTML = `
+              <div class="state-box">
+                <h2>Feed data not ready yet</h2>
+                <p>Could not load data.json. Make sure GitHub Actions has run at least once to create data.json in your repository.</p>
+                <button id="retry-btn" class="action-btn" type="button">Try again</button>
+              </div>
+            `;
+            const retryBtn = document.getElementById('retry-btn');
+            if (retryBtn) {
+              retryBtn.addEventListener('click', loadFeed);
+            }
+          }
+        }
+
+        searchInput.addEventListener('input', renderReleases);
+        ministrySelect.addEventListener('change', renderReleases);
+        clearBtn.addEventListener('click', function () {
+          searchInput.value = '';
+          renderReleases();
+          searchInput.focus();
+        });
+
+        loadFeed();
+      })();
+    </script>
+  </body>
+</html>
