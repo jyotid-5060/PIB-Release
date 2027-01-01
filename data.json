@@ -1,9 +1,105 @@
 {
-  "last_updated": "2027-01-01T12:19:08.888683+00:00",
+  "last_updated": "2027-01-01T21:12:42.181132+00:00",
   "source": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1&reg=1",
   "window_hours": 48,
-  "count": 70,
+  "count": 62,
   "items": [
+    {
+      "title": "INDIAN AIR FORCE CONTINUES SUSTAINED HADR OPERATIONS IN GUREZ AND KARGIL SECTORS",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358371",
+      "ministry": "Ministry of Defence",
+      "summary": "The Indian Air Force (IAF) continues sustained Humanitarian Assistance and Disaster Relief (HADR) operations across the snowbound valleys of Gurez, Zojila–Minimarg and Kargil, providing critical assistance to communities affected by heavy…",
+      "published_at": "2027-01-01T15:56:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "Union Minister Dr. Virendra Kumar Inaugurates ‘Samajik Adhikarita Shivir’ in Ludhiana",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358364",
+      "ministry": "Ministry of Social Justice & Empowerment",
+      "summary": "Beginning the New Year with a renewed resolve towards an inclusive and empowered society, Union Minister for Social Justice and Empowerment, Dr. Virendra Kumar, inaugurated a ‘Samajik Adhikarita Shivir’ at Guru Nanak Bhavan, Ludhiana…",
+      "published_at": "2027-01-01T15:37:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "A Year of Enhanced Passport Services, Infrastructure Development and Citizen-Centric Services",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358362",
+      "ministry": "Ministry of External Affairs",
+      "summary": "The Regional Passport Office (RPO), Pune, under the Ministry of External Affairs, Government of India, continued its efforts towards delivering efficient, transparent, accessible and citizen-centric passport services throughout 2026. With…",
+      "published_at": "2027-01-01T15:30:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "Year End Review: Department of Drinking Water and Sanitation, Ministry of Jal Shakti",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358332",
+      "ministry": "Ministry of Jal Shakti",
+      "summary": "Reform-linked MoUs with States/UTs, Gram Panchayat-led operation and maintenance, Jal Arpan and Jal Seva Aankalan strengthen accountability and community ownership",
+      "published_at": "2027-01-01T14:15:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "Union Sports Minister Dr. Mansukh Mandaviya and Meghalaya Chief Minister Conrad K. Sangma Review Preparations for Upcoming National Games",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358330",
+      "ministry": "Ministry of Youth Affairs and Sports",
+      "summary": "The Union Minister of Youth Affairs and Sports, Dr. Mansukh Mandaviya, reviewed the preparations for the forthcoming National Games, with Meghalaya Chief Minister Shri Conrad K. Sangma joining the meeting virtually.",
+      "published_at": "2027-01-01T14:14:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "IEPFA Successfully Clears Dividend Payment Backlog, Disburses ₹188 Crore in Two Months",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358314",
+      "ministry": "Ministry of Corporate Affairs",
+      "summary": "The Investor Education and Protection Fund Authority (IEPFA), under the Ministry of Corporate Affairs, has successfully processed the entire identified backlog of pending dividend payments for about 79,500 claims through a special…",
+      "published_at": "2027-01-01T13:32:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "428 Scheduled Caste Youth Enrolled in Skill Development Training Programmes in Kerala through NSFDC during the Last Five Financial Years",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358303",
+      "ministry": "Ministry of Social Justice & Empowerment",
+      "summary": "The Ministry of Social Justice and Empowerment, through the National Scheduled Castes Finance and Development Corporation (NSFDC), continues to promote the socio-economic empowerment of persons belonging to Scheduled Castes through skill…",
+      "published_at": "2027-01-01T13:12:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "Prime Minister thanks Bangladesh PM Tarique Rahman for New Year greetings, reiterates commitment to strengthening bilateral ties",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358301",
+      "ministry": "Prime Minister's Office",
+      "summary": "The Prime Minister, Shri Narendra Modi, thanked Bangladesh Prime Minister Shri Tarique Rahman for his New Year greetings and extended New Year wishes to him and the people of Bangladesh.",
+      "published_at": "2027-01-01T13:10:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "Proposed revision of third-party motor insurance to reward responsible driving and strengthen road safety",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358288",
+      "ministry": "Ministry of Road Transport & Highways",
+      "summary": "The Ministry of Road Transport and Highways has proposed amendments to rationalise third-party insurance premiums and promote safer road use, following consultations with the Insurance Regulatory and Development Authority of India (IRDAI)…",
+      "published_at": "2027-01-01T12:45:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "Union Minister Dr. Virendra Kumar Emphasises Safety, Dignity and Empowerment of SafaiMitras at ‘SafaiMitra Suraksha Evam Samman Programme’ at Ludhiana in Punjab",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358285",
+      "ministry": "Ministry of Social Justice & Empowerment",
+      "summary": "The Union Ministry of Social Justice and Empowerment, organised the ‘SafaiMitra Suraksha Evam Samman Programme’ at Guru Nanak Dev Bhawan Auditorium at Ludhiana, in the State of Punjab today.",
+      "published_at": "2027-01-01T12:38:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "Five Cheetah Cubs Born at Kuno National Park on New Year’s Day; India’s Cheetah Population Rises to 68",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358273",
+      "ministry": "Ministry of Environment, Forest and Climate Change",
+      "summary": "Union Minister for Environment, Forest and Climate Change, Shri Bhupender Yadav, today announced the birth of five cheetah cubs to seven-year-old female cheetah Veera at Kuno National Park, Madhya Pradesh. The good news came on the first…",
+      "published_at": "2027-01-01T12:29:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "Chairperson Justice Satish Chandra Sharma (Retd.) writes to Speakers of Lok Sabha, State/UT Legislative Assemblies for nomination of Associate Members",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358272",
+      "ministry": "Election Commission",
+      "summary": "",
+      "published_at": "2027-01-01T12:24:00+00:00",
+      "date_source": "pib"
+    },
     {
       "title": "CSIR-NEERI, Zilla Parishad Nagpur Sign MoA for Solar-Based Water Treatment Plant in Gundhari Pande",
       "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358239",
@@ -402,166 +498,6 @@
       "ministry": "Ministry of Labour & Employment",
       "summary": "Measures undertaken to promote Ease of Doing Business (EoDB):",
       "published_at": "2026-12-31T10:57:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Indian Army Continues Intensive Avalanche Rescue and Relief Operations at Minamarg, Dras",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357415",
-      "ministry": "Ministry of Defence",
-      "summary": "The Indian Army's Fire and Fury Corps, under the aegis of Dhruva Command, continues to undertake intensive rescue, evacuation and humanitarian assistance operations in the avalanche-affected area of Minamarg near Dras, following the…",
-      "published_at": "2026-12-30T15:31:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "INDIAN AIR FORCE CONTINUES INTENSIVE HADR OPERATIONS IN KASHMIR AND LADAKH; 195 CIVILIANS RESCUED",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357412",
-      "ministry": "Ministry of Defence",
-      "summary": "The Indian Air Force (IAF) continues to undertake extensive Humanitarian Assistance and Disaster Relief (HADR) operations across Kashmir and Ladakh, employing multiple helicopter platforms, including Chinook, Mi-17 V5, ALH and Cheetal, to…",
-      "published_at": "2026-12-30T15:20:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Rs 90.65 Lakh Sanctioned and Released under SMILE-Beggary Sub-Scheme for Rehabilitation of Persons Engaged in Begging in Puducherry",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357378",
-      "ministry": "Ministry of Social Justice & Empowerment",
-      "summary": "The Union Ministry of Social Justice and Empowerment, through its ‘Support for Marginalized Individuals for Livelihood and Enterprise (SMILE) – Comprehensive Rehabilitation of Persons Engaged in the act of Begging’ (SMILE-Beggary)…",
-      "published_at": "2026-12-30T14:49:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Over Rs 18,694 Crore Released under Pre-Matric and Post-Matric Scholarship Schemes for SC Students and Others during the Last Three Financial Years",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357377",
-      "ministry": "Ministry of Social Justice & Empowerment",
-      "summary": "The Union Ministry of Social Justice and Empowerment, through the Department of Social Justice and Empowerment, continues to promote educational inclusion and socio-economic empowerment of students belonging to Scheduled Castes (SCs)…",
-      "published_at": "2026-12-30T14:43:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "DoT Drives Major Reforms to Boost India’s Telecom Ecosystem",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357372",
-      "ministry": "Ministry of Communications",
-      "summary": "Reflecting on 2026, the Department of Telecommunications (DoT) marks a landmark year of structural reform and technological advancement across digital infrastructure, last-mile connectivity, citizen-centric services, and indigenous R&D…",
-      "published_at": "2026-12-30T14:26:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "NBA Disburses Rs. 6 Crore under Access and Benefit-Sharing Mechanism; Cumulative Disbursement Reaches Rs. 250.08 Crore",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357371",
-      "ministry": "Ministry of Environment, Forest and Climate Change",
-      "summary": "The National Biodiversity Authority has achieved a significant milestone by crossing Rs. 250 crore in cumulative disbursement under the Access and Benefit-Sharing (ABS) mechanism across the country. With the latest disbursement of Rs. 6…",
-      "published_at": "2026-12-30T14:23:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Year End Review 2026: Ministry of Panchayati Raj",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357356",
-      "ministry": "Ministry of Panchayati Raj",
-      "summary": "The year 2026 marked a significant stride towards Gram Swaraj, with the Ministry of Panchayati Raj advancing its vision of empowered, financially stronger, digitally enabled and inclusive Panchayats. Under the leadership of Prime Minister…",
-      "published_at": "2026-12-30T14:02:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Department of Posts - Year End Review 2026",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357346",
-      "ministry": "Ministry of Communications",
-      "summary": "The Department of Posts continued its transformation during 2026, strengthening its role as a nationwide provider of postal, logistics, financial and citizen-centric services. With a focus on business growth, digital modernisation…",
-      "published_at": "2026-12-30T14:00:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Government of India and ADB sign $139.55 million loan to improve urban service delivery in Puducherry",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357334",
-      "ministry": "Ministry of Finance",
-      "summary": "The Government of India and the Asian Development Bank (ADB) on 28th December 2026 signed a $139.546 million loan to improve urban service delivery and municipal governance in Puducherry.",
-      "published_at": "2026-12-30T13:43:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Union Minister Dr. Virendra Kumar to Distribute PPE Kits, Ayushman Cards and Occupational Safety Training Certificates under NAMASTE Scheme, in Ludhiana Punjab On January 1st, 2027",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357329",
-      "ministry": "Ministry of Social Justice & Empowerment",
-      "summary": "The Union Ministry of Social Justice and Empowerment, through the National Action for Mechanised Sanitation Ecosystem (NAMASTE) Scheme, continues to strengthen occupational safety, healthcare coverage, social security and socio-economic…",
-      "published_at": "2026-12-30T13:39:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "DRI seizes massive 146,000 kg illegally diverted subsidised urea in Chennai; attempted illegal export to Sri Lanka foiled",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357310",
-      "ministry": "Ministry of Finance",
-      "summary": "Continuing its cracked on illegal diversion of subsided fertiliser, the Directorate of Revenue Intelligence (DRI), in an intelligence led operation, have seized massive quantity of around 146,000 kg urea (fertilizer), foiling an attempt to…",
-      "published_at": "2026-12-30T13:29:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Parliament Question: Gender Gap in Education",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357300",
-      "ministry": "Ministry of Education",
-      "summary": "Education is in the Concurrent List of the Constitution and most of the Government schools are under the administration of the State Government and its bodies. Bridging gender and social category gaps at all levels of school education is…",
-      "published_at": "2026-12-30T13:22:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Parliament Question: Scholarships for students",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357298",
-      "ministry": "Ministry of Education",
-      "summary": "Various Departments, Ministries and Autonomous Bodies of Government of India implement different scholarship schemes for providing financial assistance to all categories of students, as per extant scheme guidelines. Details of scholarship…",
-      "published_at": "2026-12-30T13:20:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Parliament Question: Utilisation of funds under National Means-cum-Merit Scholarship",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357293",
-      "ministry": "Ministry of Education",
-      "summary": "The National Means-cum-Merit Scholarship Scheme (NMMSS) is a Central Sector Scheme implemented by the Department of School Education & Literacy, Ministry of Education. Under the scheme, 1,00,000 fresh scholarships @ ₹12,000 per annum per…",
-      "published_at": "2026-12-30T13:18:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Parliament Question: Disbursement of Educational Loan under PM Vidyalaxmi Scheme",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357290",
-      "ministry": "Ministry of Education",
-      "summary": "Since the launch of Pradhan Mantri Vidya Laxmi (PM Vidyalaxmi) Scheme on 6 November 2024 till 9 December 2026, a total of 1,56,322 education loans for an amount of ₹ 21,416.34 crore have been sanctioned. Out of these, 13.7% of education…",
-      "published_at": "2026-12-30T13:17:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Parliament Question: Single-Teacher Schools and Teacher Shortages",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357289",
-      "ministry": "Ministry of Education",
-      "summary": "The State/UT-wise details of single-teacher schools and enrolment therein, as per UDISE+ 2025-26, are placed at Annexure-I.",
-      "published_at": "2026-12-30T13:16:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Parliament Question: Industry-aligned Curriculum in Higher Education Institutes",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357283",
-      "ministry": "Ministry of Education",
-      "summary": "The Government of India launched the National Education Policy (NEP), 2020 which encourages integration of skill education & apprenticeships, envisions multiple entry and exit points and promotes lifelong learning. Further, it lays…",
-      "published_at": "2026-12-30T13:15:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Parliament Question: Admissions under RTE Act, 2009",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357286",
-      "ministry": "Ministry of Education",
-      "summary": "Section 12(1)(c) of the Right of Children to Free and Compulsory Education (RTE) Act, 2009 provides for admission of children belonging to weaker sections and disadvantaged groups in the neighbourhood, to the extent of at least 25% of the…",
-      "published_at": "2026-12-30T13:15:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Parliament Question: Integration of Online Child Safety and Digital Literacy into School Education",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357282",
-      "ministry": "Ministry of Education",
-      "summary": "The National Education Policy (NEP) 2020 emphasises the safety and rights of children and adolescents. Further, the National Curriculum Framework for School Education (NCF-SE) 2023, inter-alia, provides that it is important to establish…",
-      "published_at": "2026-12-30T13:13:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Union Minister Dr. Virendra Kumar to Lay Foundation Stone of 100-Seater Girls’ Hostel at Punjabi University, Patiala, under PM-AJAY",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357277",
-      "ministry": "Ministry of Social Justice & Empowerment",
-      "summary": "The Union Ministry of Social Justice and Empowerment, through the Hostel component of Pradhan Mantri Anusuchit Jaati Abhyuday Yojana (PM-AJAY), continues to strengthen residential and educational infrastructure for Scheduled Caste (SC)…",
-      "published_at": "2026-12-30T13:11:00+00:00",
       "date_source": "pib"
     }
   ]
