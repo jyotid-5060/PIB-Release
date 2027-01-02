@@ -1,9 +1,113 @@
 {
-  "last_updated": "2027-01-02T11:11:55.646912+00:00",
+  "last_updated": "2027-01-02T17:59:47.492959+00:00",
   "source": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1&reg=1",
   "window_hours": 48,
-  "count": 75,
+  "count": 63,
   "items": [
+    {
+      "title": "PRESIDENT OF INDIA GRACES A PUBLIC PROGRAMME AT RAIRANGPUR, ODISHA",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358664",
+      "ministry": "President's Secretariat",
+      "summary": "The President of India, Smt. Droupadi Murmu addressed a gathering at a public programme at Rairangpur, Odisha today (January 2, 2027). On the occasion, she laid foundation stones virtually for the various projects including renovation of…",
+      "published_at": "2027-01-02T15:24:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "Military Engineer Services Introduces Indigenous Green Road Surfacing Technology MSS+ for the First Time in an Indian Defence Cantonment",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358623",
+      "ministry": "Ministry of Science & Technology",
+      "summary": "In a landmark initiative towards sustainable infrastructure development and technological modernisation of defence establishments, the Military Engineer Services (MES) has introduced Modified Mix Seal Surfacing Plus (MSS+) technology for…",
+      "published_at": "2027-01-02T14:16:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "MoCA reviews air travel situation in West Asia; steps being taken to ensure passenger safety and minimise inconvenience",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358602",
+      "ministry": "Ministry of Civil Aviation",
+      "summary": "The Ministry of Civil Aviation is closely monitoring the evolving situation in West Asia and the Persian Gulf region affecting international flight operations. The airspace of Iraq, Syria, Iran and Israel remains closed, with limited…",
+      "published_at": "2027-01-02T14:03:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "Prime Minister distributes over 71,000 appointment letters to newly appointed youth at 21st Rozgar Mela",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358598",
+      "ministry": "Ministry of Labour & Employment",
+      "summary": "Prime Minister Shri Narendra Modi distributed over 71,000 appointment letters to newly appointed youth in various Government Departments and Organisations at the 21st Rozgar Mela through video conferencing today. The Prime Minister also…",
+      "published_at": "2027-01-02T13:46:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "Union Minister of State for Home Affairs Shri Nityanand Rai chairs a high-level meeting in Srinagar to review the ongoing rescue and relief operations following the avalanches in Gund Gul Sheikh village and other affected areas of the Gurez and Tulail regions of Bandipora district, the assistance being provided to the affected people, and the prevailing situation",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358594",
+      "ministry": "Ministry of Home Affairs",
+      "summary": "Union Minister of State for Home Affairs Shri Nityanand Rai today took part in a high-level meeting in Srinagar, to review rescue and relief operations, the assistance being provided to affected people and the current situation following…",
+      "published_at": "2027-01-02T13:29:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "New Year Gift for Kota: World-Class New Kota Railway Station Inaugurated",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358574",
+      "ministry": "Ministry of Railways",
+      "summary": "Lok Sabha Speaker Shri Om Birla and Union Minister for Railways, Information & Broadcasting, and Electronics & Information Technology Shri Ashwini Vaishnaw today inaugurated the redeveloped New Kota Railway Station under the Amrit Bharat…",
+      "published_at": "2027-01-02T13:00:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "Operation Drishti Brings the Gift of Sight to Rairangpur again; 631 Free Eye Surgeries Performed in two phases",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358565",
+      "ministry": "Ministry of Defence",
+      "summary": "The Armed Forces Medical Services (AFMS) has performed 271 free eye surgeries during the 14th edition of Operation DRISHTI, held at Rairangpur, Odisha, from December 28, 2026 to January 02, 2027, as part of a Multi-Specialty Mega Camp…",
+      "published_at": "2027-01-02T12:37:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "A Year of Enhanced Passport Services, Infrastructure Development and Citizen-Centric Services",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358563",
+      "ministry": "Ministry of External Affairs",
+      "summary": "The Regional Passport Office (RPO), Pune, under the Ministry of External Affairs, Government of India, continued its efforts towards delivering efficient, transparent, accessible and citizen-centric passport services throughout 2026. With…",
+      "published_at": "2027-01-02T12:27:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah releases the book ‘Sardar Teja Singh Samundri: Life and Legacy’",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358535",
+      "ministry": "Ministry of Home Affairs",
+      "summary": "Union Home Minister and Minister of Cooperation, Shri Amit Shah, released the book ‘Sardar Teja Singh Samundri: Life and Legacy’ written on the life of Sardar Teja Singh Samundri. On the occasion, the Lieutenant Governor of Delhi, Shri…",
+      "published_at": "2027-01-02T11:25:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "Pradhan Mantri Viksit Bharat Rozgar Yojana Programme Successfully Conducted Under the 21st Rozgar Mela; Around ₹13.91 Crore Disbursed in Goa",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358526",
+      "ministry": "Ministry of Labour & Employment",
+      "summary": "The Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY) programme was successfully organised on 2 January 2027 as part of the 21st Rozgar Mela, with the main national event led in New Delhi by the Hon’ble Prime Minister, Sh. Narendra Modi.",
+      "published_at": "2027-01-02T11:11:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "Union Home Minister and Minister of Cooperation Shri Amit Shah inaugurates Bharat Vandana Park in New Delhi",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358518",
+      "ministry": "Ministry of Home Affairs",
+      "summary": "Union Home Minister and Minister of Cooperation Shri Amit Shah inaugurated Bharat Vandana Park in New Delhi today. Several dignitaries, including Lieutenant Governor of Delhi Sardar Taranjit Singh Sandhu, were present on the occasion.",
+      "published_at": "2027-01-02T11:06:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "CRCS takes action based on scrutiny of annual returns; six directors of two Multi-State Cooperative Societies deemed to have vacated their offices",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358510",
+      "ministry": "Ministry of Cooperation",
+      "summary": "To realise Prime Minister Shri Narendra Modi’s vision of ‘Sahkar se Samriddhi’, under the leadership of Union Home Minister and Minister of Cooperation Shri Amit Shah, the Ministry of Cooperation is continuously working to ensure…",
+      "published_at": "2027-01-02T10:59:00+00:00",
+      "date_source": "pib"
+    },
+    {
+      "title": "Union Minister of State Smt. Raksha Khadse Addresses Newly Appointed Youth at 21st Rozgar Mela in Madurai as PM Shri Narendra Modi Distributes Over 71,000 Appointment Letters Nationwide",
+      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358501",
+      "ministry": "Ministry of Youth Affairs and Sports",
+      "summary": "Hon’ble Prime Minister Shri Narendra Modi led the 21st Rozgar Mela on 2 January 2027, distributing over 71,000 appointment letters to newly recruited candidates across various Central Government Ministries, Departments and Organisations…",
+      "published_at": "2027-01-02T10:36:00+00:00",
+      "date_source": "pib"
+    },
     {
       "title": "21st National Rozgar Mela: Over 71,000 Appointment Letters Distributed Nationwide; 300 New Recruits Participate in Goa Programme",
       "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2358497",
@@ -402,206 +506,6 @@
       "ministry": "Ministry of Education",
       "summary": "Online registration for the tenth edition of Pariksha Pe Charcha 2027 (PPC 2027) is now open at https://innovateindia1.mygov.in/. Students, teachers and parents can also register for PPC-2027 by scanning the QR code below:",
       "published_at": "2027-01-01T08:13:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Year End Review 2026-Ministry of Skill Development and Entrepreneurship",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357929",
-      "ministry": "Ministry of Skill Development and Entrepreneurship",
-      "summary": "Established in 2014 with a vision to harness India’s demographic dividend and address the growing need for an industry-ready workforce, the Ministry of Skill Development and Entrepreneurship (MSDE) has emerged as a key driver of the…",
-      "published_at": "2026-12-31T15:34:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Year-End Review 2026 of the Department of Agriculture and Farmers’ Welfare, Ministry of Agriculture and Farmers’ Welfare",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357872",
-      "ministry": "Ministry of Agriculture & Farmers Welfare",
-      "summary": "Record production of foodgrains and horticulture: During 2025–26, foodgrain production in the country is estimated at 378.54 million tonnes, and horticulture production is estimated at 386.91 million tonnes",
-      "published_at": "2026-12-31T14:24:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "MINISTRY OF MSME YEAR END REVIEW – 2026",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357868",
-      "ministry": "Ministry of Micro,Small & Medium Enterprises",
-      "summary": "The Micro, Small, and Medium Enterprises (MSME) sector plays a crucial role in India's economic and social development. It generates significant employment at low capital cost, promotes industrialization in rural and backward areas—helping…",
-      "published_at": "2026-12-31T14:05:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Delhi Railway Network Set for Major Expansion, 200 Additional Trains Planned Over Next Four Years",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357861",
-      "ministry": "Ministry of Railways",
-      "summary": "Union Minister for Railways Shri Ashwini Vaishnaw today reviewed the comprehensive plan to enhance railway capacity in the Delhi region with officials. The review focused on introducing 200 additional trains over the next four years. The…",
-      "published_at": "2026-12-31T13:52:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Hon’ble President of India to Flag Off Badampahad-Puri Express and Inaugurate Redeveloped Badampahad & Rairangpur Railway Stations",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357860",
-      "ministry": "Ministry of Railways",
-      "summary": "Smt. Droupadi Murmu, Hon’ble President of India will flag off Badampahad-Puri Express and inaugurate the Badampahad and Rairangpur Railway stations, redeveloped under the Amrit Bharat Station Scheme on 1st January 2027. These initiatives…",
-      "published_at": "2026-12-31T13:50:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "National Zoological Park thanks Over 21 Lakh Visitors for their support in 2026, welcomes everyone to 2027",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357859",
-      "ministry": "Ministry of Environment, Forest and Climate Change",
-      "summary": "As the year 2026 comes to a close, the National Zoological Park (NZP), New Delhi, extends its sincere gratitude to all visitors for their enthusiastic participation and continued support throughout the year.",
-      "published_at": "2026-12-31T13:48:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "CAQM's 146th Enforcement Task Force Meeting Reviews Enforcement Actions and Compliance Status Across NCR",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357858",
-      "ministry": "Ministry of Environment, Forest and Climate Change",
-      "summary": "The 146th meeting of the Enforcement Task Force (ETF) of the Commission for Air Quality Management in NCR and Adjoining Areas (CAQM) was held to review enforcement actions, inspections and compliance status across the National Capital…",
-      "published_at": "2026-12-31T13:47:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "2026: Delhi Records Lowest Average AQI (187) Since 2018, except for COVID Year 2020; Only 2 days fall under ‘Severe to Severe+’ category",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357856",
-      "ministry": "Ministry of Environment, Forest and Climate Change",
-      "summary": "The Commission for Air Quality Management in NCR and Adjoining Areas (CAQM), since its inception in 2021, through a series of Directions/ Advisories and Orders, has initiated various policy measures and field actions towards abatement of…",
-      "published_at": "2026-12-31T13:44:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Vice-President Calls for collective efforts to realise the vision of Viksit Bharat @2047 in New Year Address",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357852",
-      "ministry": "Vice President's Secretariat",
-      "summary": "Vice-President of India, Shri C. P. Radhakrishnan, today extended his warm greetings and best wishes to the people of India and Indians across the world on the eve of New Year 2027.",
-      "published_at": "2026-12-31T13:39:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Prime Minister expresses grief over the demise of Dr. Bhartiben Bhatt, recalls her contribution to society",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357851",
-      "ministry": "Prime Minister's Office",
-      "summary": "The Prime Minister, Shri Narendra Modi has expressed deep sorrow over the demise of Dr. Bhartiben Bhatt of Bhavnagar and recalled his long-standing and close association with the Kamalashankar Bhatt family.",
-      "published_at": "2026-12-31T13:37:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Hostels Will Play a Pivotal Role in Fulfilling Girls’ Dreams of Higher Education: Union Minister Dr. Virendra Kumar",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357841",
-      "ministry": "Ministry of Social Justice & Empowerment",
-      "summary": "Union Minister for Social Justice and Empowerment, Dr. Virendra Kumar, today laid the foundation stone of a 100-seater girls’ hostel at Punjabi University, Patiala, in the state of Punjab, under the hostel component of the Pradhan Mantri…",
-      "published_at": "2026-12-31T13:18:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "IIMC Announces PhD Admissions for Academic Session 2026-27; Applications will Open on January 1",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357822",
-      "ministry": "Ministry of Information & Broadcasting",
-      "summary": "The Indian Institute of Mass Communication (IIMC), a Deemed to be University, has announced admissions to its PhD programme for the academic session 2026-27. The application portal will go live on January 1, 2027. The last date for…",
-      "published_at": "2026-12-31T13:02:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Prasar Bhartis’s PB-SHABD Launches Nationwide Photography Contest ‘Republic@78’ to Document India’s Development Journey",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357816",
-      "ministry": "Ministry of Information & Broadcasting",
-      "summary": "PB-SHABD, the news agency service of Prasar Bharati, has launched ‘Republic@78’, a nationwide photography contest to document India’s social, economic, developmental and scientific progress as the country prepares to celebrate its 78th…",
-      "published_at": "2026-12-31T12:49:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "PRESIDENT OF INDIA’S GREETINGS ON THE EVE OF NEW YEAR",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357809",
-      "ministry": "President's Secretariat",
-      "summary": "The President of India, Smt. Droupadi Murmu sends greetings on the eve of New Year 2027.",
-      "published_at": "2026-12-31T12:44:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Union Health Minister Shri J.P. Nadda Reviews Progress under Vision Document on Narcotics Control 2026–29 During Visit to NDDTC (AIIMS), Ghaziabad",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357801",
-      "ministry": "Ministry of Health and Family Welfare",
-      "summary": "Union Minister of Health and Family Welfare, Shri Jagat Prakash Nadda, today visited the National Drug Dependence Treatment Centre (under AIIMS, New Delhi), Ghaziabad, to review its functioning and assess the progress made by the Ministry…",
-      "published_at": "2026-12-31T12:33:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "PRESIDENT OF INDIA GRACES THE INAUGURAL FUNCTION OF THE 25TH JANJATI NATIONAL SPORTS COMPETITION AT BHUBANESWAR, ODISHA",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357799",
-      "ministry": "President's Secretariat",
-      "summary": "The President of India, Smt. Droupadi Murmu graced the inaugural function of the 25th Janjati National Sports Competition at Bhubaneswar, Odisha today (December 31, 2026).",
-      "published_at": "2026-12-31T12:32:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "TRAI Assesses Mobile Network Quality across Charkhi Dadri and Adjoining Areas, including Bhiwani in Haryana LSA, during the month of October 2026",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357790",
-      "ministry": "Ministry of Communications",
-      "summary": "The Telecom Regulatory Authority of India (TRAI) has released findings of Independent Drive Test (IDT) conducted across Charkhi Dadri and adjoining areas, including Bhiwani (in Haryana LSA), during the month of October 2026, for…",
-      "published_at": "2026-12-31T12:18:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Prime Minister to distribute more than 71,000 appointment letters to newly-recruited candidates at 21st Rozgar Mela on 2nd January 2027",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357775",
-      "ministry": "Ministry of Labour & Employment",
-      "summary": "Prime Minister Shri Narendra Modi will distribute more than 71,000 appointment letters to newly recruited candidates in various Central Government Ministries, Departments and Organisations at the 21st Rozgar Mela, to be held nationwide on…",
-      "published_at": "2026-12-31T12:07:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "NHRC, India takes suo motu cognizance of the reported lodging of as many as 32 farmers under preventive custody for 11 days in Bathinda Jail, Punjab without being produced before the court",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357771",
-      "ministry": "National Human Rights Commission",
-      "summary": "The National Human Rights Commission (NHRC), India has taken suo motu cognizance of a media report that as many as 32 members of a farmers’ organisation have been held in preventive custody for 11 days in Bathinda Jail, Punjab without…",
-      "published_at": "2026-12-31T12:06:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Inauguration of Domestic Electrical Appliances Testing Facility, NTH Kolkata",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357765",
-      "ministry": "Ministry of Consumer Affairs, Food & Public Distribution",
-      "summary": "With the increasing use of electrical appliances in everyday life, ensuring their safety, reliability and conformity with prescribed quality standards has become essential for consumer protection and public safety. Appliances such as…",
-      "published_at": "2026-12-31T11:59:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "UIDAI Extends Waiver of Charges for Email Address Update Through Aadhaar Mobile App Till December 31, 2027",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357751",
-      "ministry": "Ministry of Electronics & IT",
-      "summary": "The Unique Identification Authority of India (UIDAI) has extended the waiver of charges for updating email addresses through the Aadhaar mobile app for another year, from January 1, 2027, to December 31, 2027.",
-      "published_at": "2026-12-31T11:47:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Rs 399.18 Crore Sanctioned under Venture Capital Funds and Ambedkar Social Innovation and Incubation Mission during the Last Five Financial Years",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357741",
-      "ministry": "Ministry of Social Justice & Empowerment",
-      "summary": "The Ministry of Social Justice and Empowerment, through the Venture Capital Fund for Scheduled Castes (VCF-SC), including its sub-scheme, the Ambedkar Social Innovation and Incubation Mission (ASIIM), and the Venture Capital Fund for…",
-      "published_at": "2026-12-31T11:31:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Union Minister Dr. Jitendra Singh meets Delegation of Retired Scientists of CSIR; Assures them of Taking Up their Suggestions with Concerned Health Authorities",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357734",
-      "ministry": "Ministry of Personnel, Public Grievances & Pensions",
-      "summary": "Union Minister of State (Independent Charge) for Science & Technology, Earth Sciences and MoS in the Prime Minister’s Office, Ministry of Personnel, Public Grievances and Pensions, Atomic Energy and Space, Dr. Jitendra Singh, today met a…",
-      "published_at": "2026-12-31T11:26:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "Union Minister for Information & Broadcasting Shri Ashwini Vaishnaw Unveils Government of India Calendar 2027",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357730",
-      "ministry": "Ministry of Information & Broadcasting",
-      "summary": "Union Minister for Information & Broadcasting Shri Ashwini Vaishnaw today unveiled the Government of India Calendar 2027, themed ‘जनभावनाओं से जनविकास तक’ (From People's Aspirations to People's Development). The Calendar highlights India's…",
-      "published_at": "2026-12-31T11:16:00+00:00",
-      "date_source": "pib"
-    },
-    {
-      "title": "National Review Meeting for PRAGATI-50",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357725",
-      "ministry": "Ministry of Housing & Urban Affairs",
-      "summary": "Union Minister for Housing and Urban Affairs, Shri Manohar Lal, chaired a high-level review meeting on PRAGATI-50, calling for decisive, time-bound action to transform 50 major Indian cities into Model Clean Cities under Swachh Bharat…",
-      "published_at": "2026-12-31T11:14:00+00:00",
       "date_source": "pib"
     }
   ]
